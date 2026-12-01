@@ -136,7 +136,7 @@ Storytelling is no different. People will forget if your story made sense or if 
 
 Meaning is about significance. 
 
-At its most basic, meaning is about [transferring concepts to your audience's mind]({% post_url 2024-09-01-castles-and-concreteness %}). This is a return to the idea of clarity — of creating understanding — but on a deeper level. While clarity is about removing obstacles to comprehension, meaning is about imbuing your story with substance.
+At its most basic, meaning is about [transferring concepts to your audience's mind]({% post_url 2024-09-03-castles-and-concreteness %}). This is a return to the idea of clarity — of creating understanding — but on a deeper level. While clarity is about removing obstacles to comprehension, meaning is about imbuing your story with substance.
 
 To be meaningful means your story elevates your audience, gives them something that lasts beyond the edges of your story, affects their life in some enduring way. It doesn't have to be world-changing . . . but in some tiny, perhaps almost imperceptible way, it _does_ change the world. 
 

@@ -43,7 +43,7 @@ So. If other forms of communication can entertain and inform and influence, what
 
 ### Story's unique capability
 
-Story's power is this: It allows an audience to [_inhabit_ information]({% post_url 2024-09-01-castles-and-concreteness %}). It allows you to put ideas on like shoes and walk around in them. 
+Story's power is this: It allows an audience to [_inhabit_ information]({% post_url 2024-09-03-castles-and-concreteness %}). It allows you to put ideas on like shoes and walk around in them. 
 
 It's the difference between previewing a jogging route on Google street view versus running the route itself. Both inform you about the territory. If high enough resolution, both can give you insight about where the large houses are, whose lot is well-maintained, who drives a fancy car. 
 
