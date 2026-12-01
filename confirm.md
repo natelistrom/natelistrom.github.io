@@ -9,7 +9,7 @@ image:  /assets/img/natelistrom-logo-144.png
 You're just a few steps away from more storytelling insights to level-up your craft.
 
 1. Check your email
-2. Find the confirmation email from Storytelling Notes
+2. Find the confirmation email from Ergonomic Storytelling
 3. 👉 **Tap on the confirmation link in the email**
 4. After that, you're in!
 
